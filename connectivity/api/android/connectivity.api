@@ -1,0 +1,23 @@
+public abstract interface class com/anatero/kmp/connectivity/ConnectivityRepository {
+	public fun awaitOnline (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getOnline ()Lkotlinx/coroutines/flow/StateFlow;
+}
+
+public final class com/anatero/kmp/connectivity/ConnectivityRepository$DefaultImpls {
+	public static fun awaitOnline (Lcom/anatero/kmp/connectivity/ConnectivityRepository;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/anatero/kmp/connectivity/ConnectivityRepositoryKt {
+	public static final fun ConnectivityRepository ()Lcom/anatero/kmp/connectivity/ConnectivityRepository;
+}
+
+public final class com/anatero/kmp/connectivity/OfflineException : java/lang/Exception {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class com/anatero/kmp/connectivity/RetryWhenOnlineKt {
+	public static final fun retryWhenOnline (Lkotlinx/coroutines/flow/Flow;Lcom/anatero/kmp/connectivity/ConnectivityRepository;Lkotlin/jvm/functions/Function2;)Lkotlinx/coroutines/flow/Flow;
+}
+

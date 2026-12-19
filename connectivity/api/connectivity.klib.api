@@ -1,0 +1,21 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.kmp:connectivity>
+abstract interface com.anatero.kmp.connectivity/ConnectivityRepository { // com.anatero.kmp.connectivity/ConnectivityRepository|null[0]
+    abstract val online // com.anatero.kmp.connectivity/ConnectivityRepository.online|{}online[0]
+        abstract fun <get-online>(): kotlinx.coroutines.flow/StateFlow<kotlin/Boolean> // com.anatero.kmp.connectivity/ConnectivityRepository.online.<get-online>|<get-online>(){}[0]
+
+    open suspend fun awaitOnline() // com.anatero.kmp.connectivity/ConnectivityRepository.awaitOnline|awaitOnline(){}[0]
+}
+
+final class com.anatero.kmp.connectivity/OfflineException : kotlin/Exception { // com.anatero.kmp.connectivity/OfflineException|null[0]
+    constructor <init>(kotlin/Throwable? = ...) // com.anatero.kmp.connectivity/OfflineException.<init>|<init>(kotlin.Throwable?){}[0]
+}
+
+final fun <#A: kotlin/Any?> (kotlinx.coroutines.flow/Flow<#A>).com.anatero.kmp.connectivity/retryWhenOnline(com.anatero.kmp.connectivity/ConnectivityRepository, kotlin.coroutines/SuspendFunction1<com.anatero.kmp.connectivity/OfflineException, kotlin/Unit>): kotlinx.coroutines.flow/Flow<#A> // com.anatero.kmp.connectivity/retryWhenOnline|retryWhenOnline@kotlinx.coroutines.flow.Flow<0:0>(com.anatero.kmp.connectivity.ConnectivityRepository;kotlin.coroutines.SuspendFunction1<com.anatero.kmp.connectivity.OfflineException,kotlin.Unit>){0§<kotlin.Any?>}[0]
+final fun com.anatero.kmp.connectivity/ConnectivityRepository(): com.anatero.kmp.connectivity/ConnectivityRepository // com.anatero.kmp.connectivity/ConnectivityRepository|ConnectivityRepository(){}[0]

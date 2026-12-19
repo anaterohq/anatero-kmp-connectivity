@@ -1,0 +1,19 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.kmp:connectivity-testing>
+final class com.anatero.kmp.connectivity.testing/FakeConnectivityRepository : com.anatero.kmp.connectivity/ConnectivityRepository { // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository|null[0]
+    constructor <init>(kotlin/Boolean = ...) // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.<init>|<init>(kotlin.Boolean){}[0]
+
+    final val online // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.online|{}online[0]
+        final fun <get-online>(): kotlinx.coroutines.flow/MutableStateFlow<kotlin/Boolean> // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.online.<get-online>|<get-online>(){}[0]
+
+    final var waits // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.waits|{}waits[0]
+        final fun <get-waits>(): kotlin/Int // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.waits.<get-waits>|<get-waits>(){}[0]
+
+    final suspend fun awaitOnline() // com.anatero.kmp.connectivity.testing/FakeConnectivityRepository.awaitOnline|awaitOnline(){}[0]
+}
